@@ -1,3 +1,14 @@
+## Autors
+
+Aquest taller ha estat creat i documentat per:
+
+*   Sergio Giménez
+*   Jaume Motjé
+*   Maria Jover
+*   Leandro Navarro
+*   Oriol Torres
+
+
 ## Part 1 - Configurar Wifi
 
 L'objectiu és configurar una xarxa WiFI que permeti als usuaris connectats veure els serveis del servidor.
