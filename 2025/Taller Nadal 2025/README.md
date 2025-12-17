@@ -8,6 +8,10 @@ Aquest taller ha estat creat i documentat per:
 *   Leandro Navarro
 *   Oriol Torres
 
+## Vista General
+
+<img width="825" height="399" alt="image" src="https://github.com/user-attachments/assets/a007f338-9b5d-4544-bbdb-12dc15302c27" />
+
 
 ## Part 1 - Configurar Wifi
 
